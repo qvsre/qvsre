@@ -128,7 +128,6 @@ A little corner of GitHub for web security, packet captures, and a BABYMONSTER r
 
 <p align="center">
   <a href="https://giphy.com/gifs/babymonster-f46nPxoXRGlYkRhcil"><img width="30%" alt="BABYMONSTER GIF" src="https://media.giphy.com/media/f46nPxoXRGlYkRhcil/giphy.gif"></a>
-  <a href="https://giphy.com/gifs/illit-party-press-start-dancing-dq5W62htggVeOI7oO6"><img width="30%" alt="ILLIT dance GIF" src="https://media.giphy.com/media/dq5W62htggVeOI7oO6/giphy.gif"></a>
   <a href="https://giphy.com/gifs/BLACKPINK-blackpink-black-pink-venom-KGm29xX00mplLu7kMR"><img width="30%" alt="BLACKPINK Pink Venom GIF" src="https://media.giphy.com/media/KGm29xX00mplLu7kMR/giphy.gif"></a>
 </p>
 
