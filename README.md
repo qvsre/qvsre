@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="pink-packets.jpg" alt="VIRELINE — Pink Packets. Pastel chrome lettering, a ribbon-tied heart lock, and a holographic CD." width="100%">
+  <img src="pink-packets.jpg" alt="QVSRE — Pink Packets. Pastel chrome lettering, a ribbon-tied heart lock, and a holographic CD." width="100%">
 </p>
 
 <p align="center"><strong>♡ Pastel palette. Suspicious packets. ♡</strong><br>
@@ -25,7 +25,7 @@ A little corner of GitHub for web security, packet captures, and a BABYMONSTER r
 
 <h2>🎀 The tech shelf</h2>
 
-<p>A mix of languages, platforms, and security tools for the Vireline lab.</p>
+<p>A mix of languages, platforms, and security tools for the QVSRE lab.</p>
 
 <h3>Languages</h3>
 
