@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="pink-packets.jpg" alt="QVSRE — Pink Packets. Pastel chrome lettering, a ribbon-tied heart lock, and a holographic CD." width="100%">
+  <img src="qvsre-pink-packets.jpg" alt="QVSRE — Pink Packets. Pastel chrome lettering, a ribbon-tied heart lock, and a holographic CD." width="100%">
 </p>
 
 <p align="center"><strong>♡ Pastel palette. Suspicious packets. ♡</strong><br>
